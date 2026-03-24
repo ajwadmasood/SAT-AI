@@ -98,37 +98,7 @@ export default function PracticePage() {
         </div>
       </nav>
 
-      <section className="practice-hero">
-        <p className="eyebrow">Protected Practice</p>
-        <h1>Answer one SAT math question at a time.</h1>
-        <p className="intro">
-          Welcome back{user.displayName ? `, ${user.displayName}` : ""}. Move through
-          the set with next and previous controls, just like a focused guided drill.
-        </p>
-      </section>
-
       <section className="question-stage" aria-label="SAT math questions">
-        <aside className="question-sidebar">
-          <p className="question-sidebar-label">Question Navigator</p>
-          <div className="question-dots">
-            {questions.map((question, index) => (
-              <button
-                key={question.id}
-                type="button"
-                className={index === currentIndex ? "question-dot active" : "question-dot"}
-                onClick={() => setCurrentIndex(index)}
-                aria-label={`Go to question ${question.id}`}
-              >
-                {question.id}
-              </button>
-            ))}
-          </div>
-          <p className="question-sidebar-copy">
-            College Board repeats patterns. Identify the question type first, then
-            solve with confidence.
-          </p>
-        </aside>
-
         <article className="question-focus-card">
           <div className="question-header">
             <span className="question-number">Question {currentQuestion.id}</span>

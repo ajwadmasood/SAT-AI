@@ -327,9 +327,7 @@ button {
 }
 
 .practice-nav,
-.practice-hero,
-.question-focus-card,
-.question-sidebar {
+.question-focus-card {
   border: 1px solid var(--line);
   background: var(--panel);
   backdrop-filter: blur(10px);
@@ -370,12 +368,6 @@ button {
   color: var(--muted);
 }
 
-.practice-hero {
-  margin-top: 1.25rem;
-  padding: 2rem;
-  border-radius: 28px;
-}
-
 .eyebrow {
   margin-bottom: 0.75rem;
   color: var(--accent);
@@ -383,20 +375,6 @@ button {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-}
-
-.practice-hero h1 {
-  max-width: 12ch;
-  font-size: clamp(2.8rem, 7vw, 5.5rem);
-  line-height: 0.95;
-}
-
-.intro {
-  max-width: 62ch;
-  margin-top: 1rem;
-  color: var(--muted);
-  font-size: 1.05rem;
-  line-height: 1.7;
 }
 
 .secondary-button {
@@ -422,54 +400,13 @@ button {
 }
 
 .question-stage {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 1.25rem;
+  display: block;
   margin-top: 1.5rem;
 }
 
-.question-sidebar {
-  padding: 1.25rem;
-  border-radius: 24px;
-}
-
-.question-sidebar-label {
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--accent);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.question-dots {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-
-.question-dot {
-  min-height: 3rem;
-  border: 1px solid rgba(84, 129, 168, 0.18);
-  border-radius: 16px;
-  background: #fafdff;
-  color: var(--text);
-  font-weight: 700;
-}
-
-.question-dot.active {
-  background: var(--accent);
-  color: #f7fcff;
-  box-shadow: 0 12px 22px rgba(92, 168, 222, 0.22);
-}
-
-.question-sidebar-copy {
-  margin-top: 1rem;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
 .question-focus-card {
+  width: min(760px, 100%);
+  margin: 0 auto;
   padding: 1.5rem;
   border-radius: 28px;
 }
@@ -571,9 +508,7 @@ button {
   }
 
   .practice-nav,
-  .practice-hero,
-  .question-focus-card,
-  .question-sidebar {
+  .question-focus-card {
     border-radius: 20px;
   }
 
@@ -583,14 +518,6 @@ button {
   .question-header {
     flex-direction: column;
     align-items: flex-start;
-  }
-
-  .question-stage {
-    grid-template-columns: 1fr;
-  }
-
-  .question-dots {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
   .question-next,
